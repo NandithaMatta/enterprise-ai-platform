@@ -1,0 +1,25 @@
+JOB TITLE: Senior Backend Engineer
+COMPANY: HealthTech Solutions
+LOCATION: Charlotte, NC (Hybrid)
+
+ABOUT THE ROLE
+We are looking for a Senior Backend Engineer to join our growing team. You will be responsible for building and maintaining our core healthcare data platform.
+
+RESPONSIBILITIES
+- Design and implement scalable REST APIs
+- Work with cloud infrastructure on AWS or Azure
+- Collaborate with frontend and data teams
+- Mentor junior engineers
+- Ensure HIPAA compliance in all systems
+
+REQUIRED QUALIFICATIONS
+- 5+ years of backend engineering experience
+- Strong proficiency in Python or Java
+- Experience with cloud platforms (AWS, Azure, or GCP)
+- Knowledge of SQL and NoSQL databases
+- Experience with Docker and Kubernetes
+
+NICE TO HAVE
+- Healthcare industry experience
+- Experience with HIPAA compliance
+- Knowledge of microservices architecture

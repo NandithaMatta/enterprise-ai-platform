@@ -1,0 +1,25 @@
+JOHN SMITH
+Email: john.smith@email.com
+Phone: 704-555-1234
+Location: Charlotte, NC
+
+SUMMARY
+Experienced Software Engineer with 5 years of experience in Python, Java, and cloud technologies. Strong background in building scalable backend systems and REST APIs.
+
+EXPERIENCE
+Senior Software Engineer | TechCorp Inc | 2021 - Present
+- Built microservices architecture using Python and FastAPI
+- Reduced API response time by 40% through caching strategies
+- Led a team of 4 engineers on cloud migration project
+
+Software Engineer | StartupXYZ | 2019 - 2021
+- Developed REST APIs using Java Spring Boot
+- Implemented CI/CD pipelines using Jenkins and Docker
+- Worked with PostgreSQL and MongoDB databases
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of North Carolina | 2019
+
+SKILLS
+Python, Java, FastAPI, Spring Boot, Docker, Kubernetes, AWS, PostgreSQL, MongoDB, Git
